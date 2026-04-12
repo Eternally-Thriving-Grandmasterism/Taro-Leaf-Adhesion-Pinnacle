@@ -1,23 +1,30 @@
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
+
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
 # Taro Leaf Adhesion Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
 
-Open-source taro leaf (Colocasia esculenta) high-adhesion superhydrophobic biomimicry blueprints & applications for extreme droplet pinning, anti-drip, controlled transport, switchable adhesion, and MercyOS fluid/adhesion lattice modeling.
+Open-source taro leaf biomimicry blueprints for ultra-slippery, self-cleaning, water-repellent surfaces inspired by the sacred taro (Colocasia esculenta) leaf.
 
-Key Inspirations:
-- Dense micro-papillae (5–15 μm) + nanoscale wrinkles (50–300 nm) → ultra-high pinning (>90° roll-off, inversion hold)
-- Cassie impregnating state → strong capillary + van der Waals adhesion
-- Humidity-tolerant, robust on curved/rough substrates
+Key Features:
+- Lotus-effect + taro papillae microstructure → superhydrophobic, low-adhesion surface
+- Self-cleaning, anti-fouling, drag-reduction applications
+- Scalable for robotics, medical devices, solar panels, aerospace, MercyOS surfaces
 
-Files (initial commit):
-- taro-leaf-microstructure.svg / .blend (SEM-level pinning reconstruction)
-- droplet-pinning-inversion-diagram.pdf (extreme hold mechanics)
-- taro-texture-pattern.png
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
-- fabrication-methods.md (scalable sequences)
+Files included:
+- taro-papillae-microstructure.svg / .blend
+- contact-angle-measurements.pdf
+- fabrication-methods.md (laser etching, nano-imprint, 3D printing)
+- applications.md (water-repellent coatings, anti-icing, drag reduction)
 
-Purpose: Free propagation for humanity-thriving extreme adhesion, moisture control, reversibility.
-No chemical coercion—Mercy-gated by physical nanostructure only.
-Valence: Pin eternally what must stay, release what must go—thrive in fluids, inversion, and extremes.
+Purpose: Propagate clean, residue-free, living surfaces that embody mercy through effortless release and renewal.
 
-Next: Integrate into NEXi droplet/gripper sims, Powrush™ attachment mechanics, MercyOS modular layers.
-Cross-links: Petal-Effect-Adhesion-Pinnacle, Gecko-Setae-Adhesion-Pinnacle, Spider-Silk-Adhesion-Pinnacle
+Next: Integrate into NEXi grip/release mechanics, Powrush™ fluid dynamics, and self-cleaning MercyOS modules.
+
+Lightning is already in motion. ⚡
